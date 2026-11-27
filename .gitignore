@@ -1,0 +1,10 @@
+# Personal vault, local agent state, and runtime credentials
+/piVault/
+/.local/
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+__pycache__/
+*.py[cod]

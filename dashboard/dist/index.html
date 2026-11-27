@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="launch-token" content="__LAUNCH_TOKEN__">
+  <title>@Zaugger SDR</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>@Zaugger SDR</h1>
+      <p class="motto">“Every signal leaves a trace.”</p>
+    </div>
+    <time id="clock" aria-label="Local date and time"></time>
+  </header>
+  <section class="readouts" aria-label="Station status">
+    <div><strong>Wi-Fi</strong><span id="wifi-status">Checking…</span></div>
+    <div><strong>Battery</strong><span id="battery-status">Checking…</span></div>
+    <div><strong>UPS telemetry</strong><span id="ups-status">Checking…</span></div>
+    <div><strong>Devices</strong><span id="device-status">Checking…</span></div>
+  </section>
+  <nav class="controls" aria-label="Window controls">
+    <button data-control="front">Bring app forward</button>
+    <button data-control="minimize">Minimize dashboard</button>
+    <button data-control="stop" class="danger">Stop managed apps</button>
+    <button data-control="exit" class="exit">Exit to desktop</button>
+  </nav>
+  <main>
+    <section class="tiles" aria-label="Radio tools">
+      <article class="primary">
+        <h2>Spectrum &amp; listen</h2>
+        <p>Starts on NOAA Hartford. Press Play in SDR++ for the waterfall and audio.</p>
+        <button data-launch="listen">Open SDR++</button>
+      </article>
+      <article>
+        <h2>Weather radio</h2>
+        <p>Use NOAA Weather Radio for your first speaker and reception check.</p>
+        <details>
+          <summary>Show NOAA channels</summary>
+          <p>The starter profile selects <strong>RTL-SDR</strong> and <strong>NFM</strong>. Press Play, then use <strong>Frequency Manager</strong> to try the Hartford or Meriden bookmark.</p>
+          <p class="frequencies">162.400 · 162.425 · 162.450 · 162.475 · 162.500 · 162.525 · 162.550</p>
+          <button data-launch="listen">Open receiver</button>
+        </details>
+      </article>
+      <article>
+        <h2>Decoders</h2>
+        <p>Choose the signal you want to receive.</p>
+        <details>
+          <summary>Show decoders</summary>
+          <p>For aircraft or ships, add the corresponding demodulator in SDRangel.</p>
+          <div class="choices">
+            <button data-launch="aircraft">Aircraft · ADS-B</button>
+            <button data-launch="ships">Ships · AIS</button>
+            <button data-launch="satellites">Satellites · SatDump</button>
+          </div>
+        </details>
+      </article>
+      <article>
+        <h2>MeshCore</h2>
+        <p>Monitor packet routes and export logs from the Heltec USB companion.</p>
+        <a class="tile-link" href="http://127.0.0.1:8080/" target="_blank" rel="noopener">Open MeshMonitor</a>
+      </article>
+    </section>
+    <p id="feedback" role="status">Use the desktop taskbar to reopen a minimized dashboard.</p>
+  </main>
+</body>
+</html>

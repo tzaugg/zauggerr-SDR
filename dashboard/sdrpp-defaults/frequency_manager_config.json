@@ -1,0 +1,356 @@
+{
+    "bookmarkDisplayMode": 1,
+    "lists": {
+        "Bradley airband AM": {
+            "bookmarks": {
+                "BDL ATIS": {
+                    "bandwidth": 10000,
+                    "frequency": 118150000,
+                    "mode": 2
+                },
+                "BDL Ground": {
+                    "bandwidth": 10000,
+                    "frequency": 121900000,
+                    "mode": 2
+                },
+                "BDL Tower": {
+                    "bandwidth": 10000,
+                    "frequency": 120300000,
+                    "mode": 2
+                },
+                "Bradley Approach 123.950": {
+                    "bandwidth": 10000,
+                    "frequency": 123950000,
+                    "mode": 2
+                },
+                "Bradley Approach 125.350": {
+                    "bandwidth": 10000,
+                    "frequency": 125350000,
+                    "mode": 2
+                }
+            },
+            "showOnWaterfall": false
+        },
+        "FRS and GMRS shared": {
+            "bookmarks": {
+                "FRS 01": {
+                    "bandwidth": 12500,
+                    "frequency": 462562500,
+                    "mode": 0
+                },
+                "FRS 02": {
+                    "bandwidth": 12500,
+                    "frequency": 462587500,
+                    "mode": 0
+                },
+                "FRS 03": {
+                    "bandwidth": 12500,
+                    "frequency": 462612500,
+                    "mode": 0
+                },
+                "FRS 04": {
+                    "bandwidth": 12500,
+                    "frequency": 462637500,
+                    "mode": 0
+                },
+                "FRS 05": {
+                    "bandwidth": 12500,
+                    "frequency": 462662500,
+                    "mode": 0
+                },
+                "FRS 06": {
+                    "bandwidth": 12500,
+                    "frequency": 462687500,
+                    "mode": 0
+                },
+                "FRS 07": {
+                    "bandwidth": 12500,
+                    "frequency": 462712500,
+                    "mode": 0
+                },
+                "FRS 08": {
+                    "bandwidth": 12500,
+                    "frequency": 467562500,
+                    "mode": 0
+                },
+                "FRS 09": {
+                    "bandwidth": 12500,
+                    "frequency": 467587500,
+                    "mode": 0
+                },
+                "FRS 10": {
+                    "bandwidth": 12500,
+                    "frequency": 467612500,
+                    "mode": 0
+                },
+                "FRS 11": {
+                    "bandwidth": 12500,
+                    "frequency": 467637500,
+                    "mode": 0
+                },
+                "FRS 12": {
+                    "bandwidth": 12500,
+                    "frequency": 467662500,
+                    "mode": 0
+                },
+                "FRS 13": {
+                    "bandwidth": 12500,
+                    "frequency": 467687500,
+                    "mode": 0
+                },
+                "FRS 14": {
+                    "bandwidth": 12500,
+                    "frequency": 467712500,
+                    "mode": 0
+                },
+                "FRS 15": {
+                    "bandwidth": 12500,
+                    "frequency": 462550000,
+                    "mode": 0
+                },
+                "FRS 16": {
+                    "bandwidth": 12500,
+                    "frequency": 462575000,
+                    "mode": 0
+                },
+                "FRS 17": {
+                    "bandwidth": 12500,
+                    "frequency": 462600000,
+                    "mode": 0
+                },
+                "FRS 18": {
+                    "bandwidth": 12500,
+                    "frequency": 462625000,
+                    "mode": 0
+                },
+                "FRS 19": {
+                    "bandwidth": 12500,
+                    "frequency": 462650000,
+                    "mode": 0
+                },
+                "FRS 20": {
+                    "bandwidth": 12500,
+                    "frequency": 462675000,
+                    "mode": 0
+                },
+                "FRS 21": {
+                    "bandwidth": 12500,
+                    "frequency": 462700000,
+                    "mode": 0
+                },
+                "FRS 22": {
+                    "bandwidth": 12500,
+                    "frequency": 462725000,
+                    "mode": 0
+                }
+            },
+            "showOnWaterfall": false
+        },
+        "Granby starter": {
+            "bookmarks": {
+                "01 NOAA Hartford WXJ41": {
+                    "bandwidth": 12500,
+                    "frequency": 162475000,
+                    "mode": 0
+                },
+                "02 NOAA Meriden WXJ42": {
+                    "bandwidth": 12500,
+                    "frequency": 162400000,
+                    "mode": 0
+                },
+                "03 2m amateur 146.580": {
+                    "bandwidth": 12500,
+                    "frequency": 146580000,
+                    "mode": 0
+                },
+                "04 2m amateur 147.570": {
+                    "bandwidth": 12500,
+                    "frequency": 147570000,
+                    "mode": 0
+                },
+                "05 Analog 460.525": {
+                    "bandwidth": 12500,
+                    "frequency": 460525000,
+                    "mode": 0
+                },
+                "06 NOAA Cornwall WWH33": {
+                    "bandwidth": 12500,
+                    "frequency": 162500000,
+                    "mode": 0
+                },
+                "07 NOAA Leyden WXM68": {
+                    "bandwidth": 12500,
+                    "frequency": 162425000,
+                    "mode": 0
+                },
+                "08 NOAA Egremont WXM82": {
+                    "bandwidth": 12500,
+                    "frequency": 162450000,
+                    "mode": 0
+                },
+                "09 NOAA Montville KHB47": {
+                    "bandwidth": 12500,
+                    "frequency": 162550000,
+                    "mode": 0
+                }
+            },
+            "showOnWaterfall": true
+        },
+        "Local FM news and audio check": {
+            "bookmarks": {
+                "W249CW Torrington Connecticut Public": {
+                    "bandwidth": 150000,
+                    "frequency": 97700000,
+                    "mode": 1
+                },
+                "WNPR Connecticut Public": {
+                    "bandwidth": 150000,
+                    "frequency": 90500000,
+                    "mode": 1
+                },
+                "WTIC-FM Hartford": {
+                    "bandwidth": 150000,
+                    "frequency": 96500000,
+                    "mode": 1
+                }
+            },
+            "showOnWaterfall": false
+        },
+        "Local amateur FM": {
+            "bookmarks": {
+                "2m simplex 146.580": {
+                    "bandwidth": 12500,
+                    "frequency": 146580000,
+                    "mode": 0
+                },
+                "2m simplex 147.570": {
+                    "bandwidth": 12500,
+                    "frequency": 147570000,
+                    "mode": 0
+                },
+                "2m simplex calling": {
+                    "bandwidth": 12500,
+                    "frequency": 146520000,
+                    "mode": 0
+                },
+                "W1AW Newington repeater": {
+                    "bandwidth": 12500,
+                    "frequency": 145450000,
+                    "mode": 0
+                },
+                "W1HDN Avon": {
+                    "bandwidth": 12500,
+                    "frequency": 146745000,
+                    "mode": 0
+                },
+                "W1HDN Hartford": {
+                    "bandwidth": 12500,
+                    "frequency": 146640000,
+                    "mode": 0
+                },
+                "W1HDN Torrington": {
+                    "bandwidth": 12500,
+                    "frequency": 146850000,
+                    "mode": 0
+                },
+                "W1HDN Torrington UHF": {
+                    "bandwidth": 12500,
+                    "frequency": 443600000,
+                    "mode": 0
+                },
+                "W1HDN Vernon": {
+                    "bandwidth": 12500,
+                    "frequency": 146790000,
+                    "mode": 0
+                },
+                "W1HDN Vernon linked": {
+                    "bandwidth": 12500,
+                    "frequency": 145410000,
+                    "mode": 0
+                }
+            },
+            "showOnWaterfall": false
+        },
+        "MURS VHF": {
+            "bookmarks": {
+                "MURS 1": {
+                    "bandwidth": 12500,
+                    "frequency": 151820000,
+                    "mode": 0
+                },
+                "MURS 2": {
+                    "bandwidth": 12500,
+                    "frequency": 151880000,
+                    "mode": 0
+                },
+                "MURS 3": {
+                    "bandwidth": 12500,
+                    "frequency": 151940000,
+                    "mode": 0
+                },
+                "MURS 4": {
+                    "bandwidth": 12500,
+                    "frequency": 154570000,
+                    "mode": 0
+                },
+                "MURS 5": {
+                    "bandwidth": 12500,
+                    "frequency": 154600000,
+                    "mode": 0
+                }
+            },
+            "showOnWaterfall": false
+        },
+        "Marine VHF": {
+            "bookmarks": {
+                "Marine 16 Distress and calling": {
+                    "bandwidth": 12500,
+                    "frequency": 156800000,
+                    "mode": 0
+                }
+            },
+            "showOnWaterfall": false
+        },
+        "NOAA all channels": {
+            "bookmarks": {
+                "162.400 MHz": {
+                    "bandwidth": 12500,
+                    "frequency": 162400000,
+                    "mode": 0
+                },
+                "162.425 MHz": {
+                    "bandwidth": 12500,
+                    "frequency": 162425000,
+                    "mode": 0
+                },
+                "162.450 MHz": {
+                    "bandwidth": 12500,
+                    "frequency": 162450000,
+                    "mode": 0
+                },
+                "162.475 MHz": {
+                    "bandwidth": 12500,
+                    "frequency": 162475000,
+                    "mode": 0
+                },
+                "162.500 MHz": {
+                    "bandwidth": 12500,
+                    "frequency": 162500000,
+                    "mode": 0
+                },
+                "162.525 MHz": {
+                    "bandwidth": 12500,
+                    "frequency": 162525000,
+                    "mode": 0
+                },
+                "162.550 MHz": {
+                    "bandwidth": 12500,
+                    "frequency": 162550000,
+                    "mode": 0
+                }
+            },
+            "showOnWaterfall": false
+        }
+    },
+    "selectedList": "Granby starter"
+}
